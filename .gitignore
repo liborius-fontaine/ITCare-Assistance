@@ -1,0 +1,10 @@
+# Fichiers de configuration locale (identifiants à ne pas publier)
+/config/*.local.php
+
+# Données générées et fichiers temporaires
+/storage/*
+!/storage/.gitkeep
+!/storage/.htaccess
+*.log
+.DS_Store
+Thumbs.db
